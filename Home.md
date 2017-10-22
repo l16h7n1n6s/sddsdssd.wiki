@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/prt2.PNG">
+  <img width="460" height="300" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr2.PNG">
 </p>
 
 <p align="center">
