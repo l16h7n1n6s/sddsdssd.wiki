@@ -47,6 +47,8 @@ Packet 2 from the Tor proxy, is the ACK  indicating that it received the Greetin
 </p>
 
 # Packets 4-6: Client's Connection Request
+
+Packet 4-6 is the "Client's Connection Request", containing this data:
   * IP address, 4 bytes
   * the user ID string, variable length
   * Domain name: rmirgi5vplhqilwz.onion
