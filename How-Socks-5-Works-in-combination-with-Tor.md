@@ -1,5 +1,5 @@
 # What is a proxy server?
-As context clues may provide, a proxy server is an application or a computer system that acts as a middleman between your computer and the greater internet at-large. Any web traffic that is directed through a proxy server will appear to originate from the proxy server’s IP address, not your personal address.
+<p>As context clues may provide, a proxy server is an application or a computer system that acts as a middleman between your computer and the greater internet at-large. Any web traffic that is directed through a proxy server will appear to originate from the proxy server’s IP address, not your personal address.</p>
 # What is SOCKS?
 SOCKS, which is formally recognized as Socket Secure, is a protocol specifically used for proxy servers. SOCKS5 is an extension of the SOCKS protocol that supports advanced networking technologies, such as the UDP protocol and IPv6. Additionally, since SOCKS servers do not distinguish between network traffic types (such as HTTP for web browsing, SMTP for email, FTP for torrent files, etc.) they are considered to be the most flexible for proxy server protocols.
 
