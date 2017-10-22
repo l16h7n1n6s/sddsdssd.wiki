@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img width="960" height="600" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr2.PNG">
+  <img width="960" height="900" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr2.PNG">
 </p>
 
 <p align="center">
-  <img width="660" height="700" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr3.PNG">
+  <img width="1000" height="1000" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr3.PNG">
 </p>
 
 <p align="center">
