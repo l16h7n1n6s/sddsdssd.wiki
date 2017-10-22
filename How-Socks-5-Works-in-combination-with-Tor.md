@@ -16,9 +16,10 @@ The reason Wireshark cannot capture loopback traffic on Windows, is in part due 
 
 So, What do we do?
 
-We can use a raw packet analyzer, for example RawCap. RawCap can sniff any interface that has an IP address, including 127.0.0.1 (localhost/loopback). RawCap also enables you to save captured traffic as .pcap file! This means we can still use Wireshark to analyze our captures! Awesome!!
+We can use a raw packet analyzer, for example <a href ="http://www.netresec.com/?page=RawCap"> RawCap </a>. RawCap can sniff any interface that has an IP address, including 127.0.0.1 (localhost/loopback). RawCap also enables you to save captured traffic as .pcap file! This means we can still use Wireshark to analyze our captures! Awesome!!
 
-Using RawCap is easy simply execute C:\> RawCap.exe
+Using RawCap is easy simply execute 
+> C:\> RawCap.exe.
 
 
 <p align="center">
