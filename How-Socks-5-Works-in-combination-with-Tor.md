@@ -21,7 +21,8 @@ We can use a raw packet analyzer, for example <a href ="http://www.netresec.com/
 Using RawCap is easy simply execute 
 > C:\> RawCap.exe.
 
-The Tor proxy listens on 127.0.0.1:9020. However, Wireshark cannot sniff packets on the loopback interface. The pcap of that TCP stream would be auto saved in the same path with the executable.
+The Tor proxy listens on 127.0.0.1:9020, thus once we complete the packet capture using RawCap, and the contents will be  stored in a .pcap file e.g. dumpfile.pcap. We will be ready to analyze the pcap file using Wireshark
+
 
 # Packets 1-2: TCP Handshake and Greeting from Client
 
