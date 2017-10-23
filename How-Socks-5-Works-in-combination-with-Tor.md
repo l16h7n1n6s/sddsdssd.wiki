@@ -33,17 +33,17 @@ The Tor proxy listens on 127.0.0.1:9020. However, Wireshark cannot sniff packets
  Packet 3 is port number, 2 bytes
 
 <p align="center">
-  <img width="860" height="400" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/prt1.PNG">
+  <img width="800" height="550" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/prt1.PNG">
 </p>
 
 <p align="center">
-  <img width="600" height="300" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr2.PNG">
+  <img width="800" height="550" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr2.PNG">
 </p>
 
 Packet 2 from the Tor proxy, is the ACK  indicating that it received the Greeting packet and request granted.
 
 <p align="center">
-  <img width="800" height="500" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr4.PNG">
+  <img width="800" height="550" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr4.PNG">
 </p>
 
 # Packets 4-6: Client's Connection Request
@@ -54,5 +54,5 @@ Packet 4-6 is the "Client's Connection Request", containing this data:
   * Domain name: rmirgi5vplhqilwz.onion
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr3.PNG">
+  <img width="800" height="550" src="https://github.com/l16h7n1n6s/sddsdssd/blob/master/Wireshark/ptr3.PNG">
 </p>
