@@ -28,6 +28,7 @@ The Tor proxy listens on 127.0.0.1:9020, thus once we complete the packet captur
 
  Packets 1-3 are the TCP handshake, SYN, SYN/ACK, ACK, establishing a connection from 127.0.0.1:15049 to the Tor proxy at 127.0.0.1:9020.
   * Socks version number: 4
+
  Packet 2 is a "Greeting from Client", with only one bytes of data:
    * 0x01 = establish a TCP/IP stream connection
    * 0x02 = establish a TCP/IP port binding
