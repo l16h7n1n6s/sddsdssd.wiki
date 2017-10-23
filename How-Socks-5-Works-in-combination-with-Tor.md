@@ -25,7 +25,7 @@ Using RawCap is easy simply execute
 The Tor proxy listens on 127.0.0.1:9020 thus, once we complete the packet capture using RawCap, and the contents will be  stored in a .pcap file e.g. dumpfile.pcap we will be ready to analyze the pcap file using Wireshark
 
 
-# Packets 1-2: TCP Handshake and Greeting from Client
+# Packets 1-3: TCP Handshake and Greeting from Client
 
  Packets 1-3 are the TCP handshake, SYN, SYN/ACK, ACK, establishing a connection from 127.0.0.1:15049 to the Tor proxy at 127.0.0.1:9020.
   * Socks version number: 4
